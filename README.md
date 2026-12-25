@@ -25,6 +25,19 @@ npm run build
 The generated `dist/` directory can also be published to any static web host.
 No credentials or backend are needed. The browser needs access to the price API.
 
+## Install as an app
+
+Open the site over HTTPS (or use the local loopback URL for development).
+In a supported desktop or Android browser, choose **Install app** from the
+address bar or browser menu. If offered, select **Open as window**.
+On iPhone or iPad, open the site in Safari,
+tap **Share → Add to Home Screen**, enable **Open as Web App** if shown,
+then tap **Add**.
+
+The installed dashboard opens in its own window on supported devices. It
+requires an internet connection to load the app and fetch prices. There is
+no service worker or offline price storage.
+
 ## Deploy to Cloudflare
 
 ### Workers (Git integration)

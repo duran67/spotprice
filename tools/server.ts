@@ -8,6 +8,10 @@ if (!Number.isInteger(port) || port < 1 || port > 65535) {
 const assets = new Map([
   ["/", ["index.html", "text/html; charset=utf-8"]],
   ["/index.html", ["index.html", "text/html; charset=utf-8"]],
+  ["/manifest.webmanifest", ["manifest.webmanifest", "application/manifest+json"]],
+  ["/icon-192.png", ["icon-192.png", "image/png"]],
+  ["/icon-512.png", ["icon-512.png", "image/png"]],
+  ["/apple-touch-icon.png", ["apple-touch-icon.png", "image/png"]],
   ["/styles.css", ["styles.css", "text/css; charset=utf-8"]],
   ["/main.js", ["main.js", "text/javascript; charset=utf-8"]],
   ["/prices.js", ["prices.js", "text/javascript; charset=utf-8"]],
